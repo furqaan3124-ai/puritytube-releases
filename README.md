@@ -6,7 +6,7 @@ Direct download of the Purity Tube Android app.
 
 | | |
 |---|---|
-| Version | 1.1.8 (versionCode 10) |
+| Version | 1.1.9 (versionCode 11) |
 | Size | 45.7 MB |
 | Requires | Android 7.0+ |
 | Architecture | arm64-v8a |
@@ -36,7 +36,7 @@ use and which more than doubled the download for no benefit to a real device.
 ## Verifying the download
 
 ```
-sha256  0515a1a5b492bcd20a3422d80e5298ec55c26135b0d90c0e022c5cf5e619fee0
+sha256  a02d370ea19ed58b84486b0d0f1d7efe508e752b2eee1551e5d95214f15271df
 ```
 
 ## Releases
